@@ -1,0 +1,20 @@
+# Dependências e telas compiladas (recriadas com npm install / npm run build)
+node_modules/
+web/dist/
+
+# Dados reais: banco, arquivos enviados pelos professores, e-mails de teste e backups
+dados/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Segredos: chave de login e senha do Gmail
+.env
+.env.*
+!.env.example
+
+# Configurações locais do editor e do Claude
+.claude/
+.vscode/
+
+*.log

@@ -1,0 +1,24 @@
+{
+  "name": "server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --disable-warning=ExperimentalWarning src/index.js",
+    "start": "node --disable-warning=ExperimentalWarning src/index.js",
+    "test": "node --disable-warning=ExperimentalWarning --test --test-concurrency=1 \"test/**/*.test.js\"",
+    "exemplo": "node --disable-warning=ExperimentalWarning src/scripts/exemplo.js",
+    "remover-exemplo": "node --disable-warning=ExperimentalWarning src/scripts/remover-exemplo.js",
+    "lembretes": "node --disable-warning=ExperimentalWarning src/scripts/lembretes.js",
+    "criar-admin": "node --disable-warning=ExperimentalWarning src/scripts/criar-admin.js",
+    "testar-email": "node --disable-warning=ExperimentalWarning src/scripts/testar-email.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.0.2",
+    "nodemailer": "^10.6.1"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "cronograma-de-entregas",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Prazos de documentos dos professores: cronograma, pendências, ranking e avisos por e-mail.",
+  "workspaces": ["server", "web"],
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,magenta \"npm run dev -w server\" \"npm run dev -w web\"",
+    "build": "npm run build -w web",
+    "start": "npm run start -w server",
+    "test": "npm test -w server",
+    "exemplo": "npm run exemplo -w server",
+    "remover-exemplo": "npm run remover-exemplo -w server",
+    "lembretes": "npm run lembretes -w server",
+    "criar-admin": "npm run criar-admin -w server",
+    "testar-email": "npm run testar-email -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
